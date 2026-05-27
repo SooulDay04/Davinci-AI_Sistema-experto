@@ -1,0 +1,24 @@
+# DavinciAI — Backend Requirements
+# Instalar con: pip install -r requirements.txt
+#
+# Nota para face_recognition en Linux/Docker:
+#   apt-get install -y cmake libopenblas-dev liblapack-dev
+#   pip install dlib face_recognition
+
+fastapi==0.100.1
+uvicorn[standard]==0.23.2
+sentence-transformers==2.7.0
+requests==2.31.0
+python-multipart==0.0.6
+pydantic[email]==1.10.13
+
+# ── Visión Artificial ────────────────────────────────────────
+opencv-python-headless==4.9.0.80   # headless = sin GUI (ideal para servidor)
+face_recognition==1.3.0            # requiere dlib (se instala automáticamente)
+numpy>=1.24.0
+
+# ── Seguridad (recomendado reemplazar el hash simple) ────────
+passlib[bcrypt]==1.7.4
+
+# ── JWT (recomendado para tokens de sesión reales) ───────────
+python-jose[cryptography]==3.3.0
